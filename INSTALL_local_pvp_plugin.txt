@@ -1,0 +1,29 @@
+THE SHADOW DUNGEONS 2.0.1 - LOCAL PvP PLUGIN INSTALLATION
+
+Requirements
+- The Shadow Dungeons 2.0.1 Build 30546 client
+- Python 3.9 or newer recommended
+- A private LAN/Wi-Fi network for local PvP
+
+Install
+1. Download local_pvp_plugin_1.0.zip.
+2. Open The Shadow Dungeons.
+3. Select Options > Plugins.
+4. Select Add/install plugin (.py or .zip).
+5. Enter the full path to the downloaded ZIP file (or browse by typing/pasting the path).
+6. Confirm installation. The plugin is installed in the game's .shadow-dungeons/plugins directory.
+7. Return to Player vs Player. Local network PvP will now be available.
+
+Use
+- Host: Player vs Player > Local network PvP > Run Local PvP plugin > Host a lobby.
+- The host shares the displayed LAN address with the other player.
+- Join: choose Join a host and enter the host's LAN URL.
+- If Windows Firewall prompts, permit Python only on Private networks.
+- Both players must be on the same local network. School/work networks may block peer-to-peer connections; do not bypass network policies.
+- Port 8765 is used by the plugin. If already occupied, hosting will fail.
+
+Remove
+Options > Plugins > Remove plugin. Select Local PvP. The plugin folder and its bundled server module are removed.
+
+Security note
+Only install plugins from sources you trust. Plugins are Python code and can access files and run commands with the permissions of your account. This plugin is bundled with its own local server module, so the separate server file is no longer required beside the game client.
